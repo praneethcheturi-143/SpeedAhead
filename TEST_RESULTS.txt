@@ -1,0 +1,54 @@
+Building for debugging...
+[0/13] Write sources
+[2/13] Write swift-version--1BA0962812E73E12.txt
+[4/15] Emitting module SpeedAheadCore
+[5/15] Compiling SpeedAheadCore Engine.swift
+[6/16] Wrapping AST for SpeedAheadCore for debugging
+[8/18] Emitting module SpeedAheadCoreTests
+[9/18] Compiling SpeedAheadCoreTests EngineTests.swift
+[10/19] /mnt/data/SpeedAheadNative/.build/x86_64-unknown-linux-gnu/debug/SpeedAheadCorePackageDiscoveredTests.derived/all-discovered-tests.swift
+[11/19] Write sources
+[12/19] Wrapping AST for SpeedAheadCoreTests for debugging
+[14/22] Emitting module SpeedAheadCorePackageDiscoveredTests
+[15/22] Compiling SpeedAheadCorePackageDiscoveredTests all-discovered-tests.swift
+[16/22] Compiling SpeedAheadCorePackageDiscoveredTests SpeedAheadCoreTests.swift
+[17/23] /mnt/data/SpeedAheadNative/.build/x86_64-unknown-linux-gnu/debug/SpeedAheadCorePackageTests.derived/runner.swift
+[18/23] Write sources
+[19/23] Wrapping AST for SpeedAheadCorePackageDiscoveredTests for debugging
+[21/25] Compiling SpeedAheadCorePackageTests runner.swift
+[22/25] Emitting module SpeedAheadCorePackageTests
+[23/26] Wrapping AST for SpeedAheadCorePackageTests for debugging
+[24/26] Write Objects.LinkFileList
+[25/26] Linking SpeedAheadCorePackageTests.xctest
+Build complete! (7.34s)
+Test Suite 'All tests' started at 2026-12-09 08:40:10.061
+Test Suite 'debug.xctest' started at 2026-12-09 08:40:10.074
+Test Suite 'EngineTests' started at 2026-12-09 08:40:10.074
+Test Case 'EngineTests.testAmbiguity' started at 2026-12-09 08:40:10.074
+Test Case 'EngineTests.testAmbiguity' passed (0.001 seconds)
+Test Case 'EngineTests.testMatch' started at 2026-12-09 08:40:10.076
+Test Case 'EngineTests.testMatch' passed (0.0 seconds)
+Test Case 'EngineTests.testMissingLimit' started at 2026-12-09 08:40:10.076
+Test Case 'EngineTests.testMissingLimit' passed (0.0 seconds)
+Test Case 'EngineTests.testPoorAccuracy' started at 2026-12-09 08:40:10.076
+Test Case 'EngineTests.testPoorAccuracy' passed (0.0 seconds)
+Test Case 'EngineTests.testRateLimit' started at 2026-12-09 08:40:10.076
+Test Case 'EngineTests.testRateLimit' passed (0.0 seconds)
+Test Case 'EngineTests.testReplayGate' started at 2026-12-09 08:40:10.076
+Test Case 'EngineTests.testReplayGate' passed (0.0 seconds)
+Test Case 'EngineTests.testStale' started at 2026-12-09 08:40:10.077
+Test Case 'EngineTests.testStale' passed (0.0 seconds)
+Test Case 'EngineTests.testStationary' started at 2026-12-09 08:40:10.077
+Test Case 'EngineTests.testStationary' passed (0.0 seconds)
+Test Case 'EngineTests.testWrongDirection' started at 2026-12-09 08:40:10.077
+Test Case 'EngineTests.testWrongDirection' passed (0.0 seconds)
+Test Suite 'EngineTests' passed at 2026-12-09 08:40:10.077
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'debug.xctest' passed at 2026-12-09 08:40:10.077
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+Test Suite 'All tests' passed at 2026-12-09 08:40:10.077
+	 Executed 9 tests, with 0 failures (0 unexpected) in 0.002 (0.002) seconds
+◇ Test run started.
+↳ Testing Library Version: 6.2.1 (c9d57c83568b06d)
+↳ Target Platform: x86_64-unknown-linux-gnu
+✔ Test run with 0 tests in 0 suites passed after 0.001 seconds.

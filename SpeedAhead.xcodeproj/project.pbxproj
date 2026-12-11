@@ -1,0 +1,296 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		A00000000000000000000018 /* SpeedAheadApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000006 /* SpeedAheadApp.swift */; };
+		A00000000000000000000019 /* Engine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A00000000000000000000007 /* Engine.swift */; };
+		AA04792A30C9906F00D37403 /* GoogleNavigation in Frameworks */ = {isa = PBXBuildFile; productRef = AA04792930C9906F00D37403 /* GoogleNavigation */; };
+		AA04792D30C997F500D37403 /* GooglePlaces in Frameworks */ = {isa = PBXBuildFile; productRef = AA04792C30C997F500D37403 /* GooglePlaces */; };
+		AA04792F30C997F500D37403 /* GooglePlacesSwift in Frameworks */ = {isa = PBXBuildFile; productRef = AA04792E30C997F500D37403 /* GooglePlacesSwift */; };
+		AA04793230C9A68500D37403 /* MapboxNavigationCore in Frameworks */ = {isa = PBXBuildFile; productRef = AA04793130C9A68500D37403 /* MapboxNavigationCore */; };
+		AA04793430C9A68500D37403 /* MapboxNavigationUIKit in Frameworks */ = {isa = PBXBuildFile; productRef = AA04793330C9A68500D37403 /* MapboxNavigationUIKit */; };
+		AA04793630C9AFF400D37403 /* FreeDriveView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04793530C9AFF400D37403 /* FreeDriveView.swift */; };
+		AA04793830CA117000D37403 /* SpeedLimitPrediction.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04793730CA117000D37403 /* SpeedLimitPrediction.swift */; };
+		AA04793A30CA125900D37403 /* RouteSpeedLimitProvider.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04793930CA125900D37403 /* RouteSpeedLimitProvider.swift */; };
+		AA04793C30CA19DA00D37403 /* PredictiveRouteEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04793B30CA19DA00D37403 /* PredictiveRouteEngine.swift */; };
+		AA04793E30CA1B3F00D37403 /* PredictiveNavigationView.swift in Sources */ = {isa = PBXBuildFile; fileRef = AA04793D30CA1B3F00D37403 /* PredictiveNavigationView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		A00000000000000000000006 /* SpeedAheadApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpeedAheadApp.swift; path = App/SpeedAheadApp.swift; sourceTree = "<group>"; };
+		A00000000000000000000007 /* Engine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = Engine.swift; path = Sources/SpeedAheadCore/Engine.swift; sourceTree = "<group>"; };
+		A00000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; name = Info.plist; path = App/Info.plist; sourceTree = "<group>"; };
+		A00000000000000000000009 /* SpeedAhead.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SpeedAhead.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA04793530C9AFF400D37403 /* FreeDriveView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = FreeDriveView.swift; sourceTree = "<group>"; };
+		AA04793730CA117000D37403 /* SpeedLimitPrediction.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpeedLimitPrediction.swift; sourceTree = "<group>"; };
+		AA04793930CA125900D37403 /* RouteSpeedLimitProvider.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RouteSpeedLimitProvider.swift; sourceTree = "<group>"; };
+		AA04793B30CA19DA00D37403 /* PredictiveRouteEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictiveRouteEngine.swift; sourceTree = "<group>"; };
+		AA04793D30CA1B3F00D37403 /* PredictiveNavigationView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PredictiveNavigationView.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		A00000000000000000000014 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA04793230C9A68500D37403 /* MapboxNavigationCore in Frameworks */,
+				AA04792A30C9906F00D37403 /* GoogleNavigation in Frameworks */,
+				AA04793430C9A68500D37403 /* MapboxNavigationUIKit in Frameworks */,
+				AA04792D30C997F500D37403 /* GooglePlaces in Frameworks */,
+				AA04792F30C997F500D37403 /* GooglePlacesSwift in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		A00000000000000000000003 = {
+			isa = PBXGroup;
+			children = (
+				AA04793530C9AFF400D37403 /* FreeDriveView.swift */,
+				AA04793D30CA1B3F00D37403 /* PredictiveNavigationView.swift */,
+				A00000000000000000000006 /* SpeedAheadApp.swift */,
+				AA04793730CA117000D37403 /* SpeedLimitPrediction.swift */,
+				AA04793930CA125900D37403 /* RouteSpeedLimitProvider.swift */,
+				AA04793B30CA19DA00D37403 /* PredictiveRouteEngine.swift */,
+				A00000000000000000000007 /* Engine.swift */,
+				A00000000000000000000008 /* Info.plist */,
+				A00000000000000000000004 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		A00000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A00000000000000000000009 /* SpeedAhead.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		A00000000000000000000005 /* SpeedAhead */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = A00000000000000000000012 /* Build configuration list for PBXNativeTarget "SpeedAhead" */;
+			buildPhases = (
+				A00000000000000000000013 /* Sources */,
+				A00000000000000000000014 /* Frameworks */,
+				A00000000000000000000015 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = SpeedAhead;
+			packageProductDependencies = (
+				AA04792930C9906F00D37403 /* GoogleNavigation */,
+				AA04792C30C997F500D37403 /* GooglePlaces */,
+				AA04792E30C997F500D37403 /* GooglePlacesSwift */,
+				AA04793130C9A68500D37403 /* MapboxNavigationCore */,
+				AA04793330C9A68500D37403 /* MapboxNavigationUIKit */,
+			);
+			productName = SpeedAhead;
+			productReference = A00000000000000000000009 /* SpeedAhead.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		A00000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1500;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A00000000000000000000002 /* Build configuration list for PBXProject "SpeedAhead" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = A00000000000000000000003;
+			packageReferences = (
+				AA04792830C9906F00D37403 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */,
+				AA04792B30C997F500D37403 /* XCRemoteSwiftPackageReference "ios-places-sdk" */,
+				AA04793030C9A68500D37403 /* XCRemoteSwiftPackageReference "mapbox-navigation-ios" */,
+			);
+			productRefGroup = A00000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				A00000000000000000000005 /* SpeedAhead */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		A00000000000000000000015 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A00000000000000000000013 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A00000000000000000000018 /* SpeedAheadApp.swift in Sources */,
+				AA04793630C9AFF400D37403 /* FreeDriveView.swift in Sources */,
+				AA04793830CA117000D37403 /* SpeedLimitPrediction.swift in Sources */,
+				AA04793A30CA125900D37403 /* RouteSpeedLimitProvider.swift in Sources */,
+				AA04793E30CA1B3F00D37403 /* PredictiveNavigationView.swift in Sources */,
+				AA04793C30CA19DA00D37403 /* PredictiveRouteEngine.swift in Sources */,
+				A00000000000000000000019 /* Engine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		A00000000000000000000010 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A00000000000000000000011 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		A00000000000000000000016 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = L3U8ZRCK3X;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(LD_RUNPATH_SEARCH_PATHS_$(IS_MACCATALYST))",
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.speedahead.research;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		A00000000000000000000017 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = L3U8ZRCK3X;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = App/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(LD_RUNPATH_SEARCH_PATHS_$(IS_MACCATALYST))",
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.speedahead.research;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A00000000000000000000002 /* Build configuration list for PBXProject "SpeedAhead" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000010 /* Debug */,
+				A00000000000000000000011 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		A00000000000000000000012 /* Build configuration list for PBXNativeTarget "SpeedAhead" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A00000000000000000000016 /* Debug */,
+				A00000000000000000000017 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA04792830C9906F00D37403 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-navigation-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 11.4.0;
+			};
+		};
+		AA04792B30C997F500D37403 /* XCRemoteSwiftPackageReference "ios-places-sdk" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/googlemaps/ios-places-sdk";
+			requirement = {
+				kind = exactVersion;
+				version = 11.4.1;
+			};
+		};
+		AA04793030C9A68500D37403 /* XCRemoteSwiftPackageReference "mapbox-navigation-ios" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mapbox/mapbox-navigation-ios.git";
+			requirement = {
+				kind = exactVersion;
+				version = 3.36.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		AA04792930C9906F00D37403 /* GoogleNavigation */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA04792830C9906F00D37403 /* XCRemoteSwiftPackageReference "ios-navigation-sdk" */;
+			productName = GoogleNavigation;
+		};
+		AA04792C30C997F500D37403 /* GooglePlaces */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA04792B30C997F500D37403 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlaces;
+		};
+		AA04792E30C997F500D37403 /* GooglePlacesSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA04792B30C997F500D37403 /* XCRemoteSwiftPackageReference "ios-places-sdk" */;
+			productName = GooglePlacesSwift;
+		};
+		AA04793130C9A68500D37403 /* MapboxNavigationCore */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA04793030C9A68500D37403 /* XCRemoteSwiftPackageReference "mapbox-navigation-ios" */;
+			productName = MapboxNavigationCore;
+		};
+		AA04793330C9A68500D37403 /* MapboxNavigationUIKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA04793030C9A68500D37403 /* XCRemoteSwiftPackageReference "mapbox-navigation-ios" */;
+			productName = MapboxNavigationUIKit;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = A00000000000000000000001 /* Project object */;
+}
