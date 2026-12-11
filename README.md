@@ -72,3 +72,22 @@ posted road signs and applicable traffic laws.
 Venkata Praneeth Cheturi
 M.S. Computer Science - Artificial Intelligence
 University at Buffalo, SUNY
+
+## Automated Test Results
+
+Validated on macOS using Swift Package Manager
+on December 11, 2026.
+
+- Unit tests executed: 9
+- Tests passed: 9
+- Failures: 0
+- Pass rate: 100%
+
+Test scenarios include road matching, ambiguity,
+missing speed limits, GPS accuracy, rate limiting,
+replay gating, stale location data, stationary
+vehicles and incorrect travel direction.
+
+Run the core engine tests locally:
+
+    swift test
